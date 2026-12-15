@@ -5,8 +5,6 @@
 }:
 {
   plugins = {
-    copilot-lua.enable = true;
-
     codex = {
       enable = true;
       settings.border = "rounded";
